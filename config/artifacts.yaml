@@ -745,6 +745,7 @@ artifacts:
     license: repository-license-review-required
     validation:
       kind: checksum_only
+      normalize_newlines: lf
 
   - id: hydro_availability_2022
     description: Stage 03 hourly hydro availability for all baseline hydro plants.
@@ -764,6 +765,7 @@ artifacts:
     license: repository-license-review-required
     validation:
       kind: checksum_only
+      normalize_newlines: lf
 
   - id: renewable_availability_2022
     description: Stage 03 hourly solar and onshore-wind availability for the baseline fleet.
@@ -777,12 +779,13 @@ artifacts:
       writer: notebooks/03_prepare_renewable_and_hydro_profiles.ipynb
     persistent_uri: https://github.com/Fernando3161/EcuadorElectricGrid
     download_url: null
-    bytes: 3149381
-    sha256: c7b8e9f768f4846f7e13e05a3122663ca6336b1eb32aa183246c55820904b14a
+    bytes: 3149401
+    sha256: 41624a7f748f39fadd9c107cd54c865832943a3deebf479888f6b69af7cb9000
     media_type: text/csv
     license: repository-license-review-required
     validation:
       kind: checksum_only
+      normalize_newlines: lf
 
   - id: generator_dispatch_cost_assumptions
     description: Carrier-level marginal and capital cost assumptions used for dispatch preparation.
