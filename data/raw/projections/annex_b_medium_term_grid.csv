@@ -1,0 +1,60 @@
+﻿source_row,original_title,name,numbers_in_title,year,notes
+1,"Subestación Nueva Prosperina, ampliación 230kV, 2X60 MVAR","Subestación Nueva Prosperina, ampliación",230 kV; 2X60 MVAR,2026,"2X60 = 2 units of 60 MVAR (reactive compensation); kept as printed, total not computed."
+2,"Subestación Quevedo 230/69 kV, 225 MVA, reposición autotransformador","Subestación Quevedo, reposición autotransformador",230/69 kV; 225 MVA,2026,
+3,"Subestación San Rafael 500/230 kV, ampliación","Subestación San Rafael, ampliación",500/230 kV,2026,
+4,"Subestación Orquídeas, ampliación 230kV, 2X60 MVAR","Subestación Orquídeas, ampliación",230 kV; 2X60 MVAR,2026,"2X60 = 2 units of 60 MVAR; kept as printed, total not computed."
+5,"Subestación Baba 230/69 kV, ampliación","Subestación Baba, ampliación",230/69 kV,2026,
+6,Sistema de Transmisión Nueva Macas 230/138 kV,Sistema de Transmisión Nueva Macas,230/138 kV,2026,"'Nueva' is part of the place name, not a number."
+7,"Subestación Concordia 138kV, ampliación","Subestación Concordia, ampliación",138 kV,2027,
+8,Sistema de Transmisión Urcuqui - Pimampiro 230 kV,Sistema de Transmisión Urcuqui - Pimampiro,230 kV,2027,
+9,Sistema de Transmisión Mazar Flotante - Taday 230 kV,Sistema de Transmisión Mazar Flotante - Taday,230 kV,2027,
+10,Sistema de Transmisión Durán Norte 230/138 kV,Sistema de Transmisión Durán Norte,230/138 kV,2027,
+11,Sistema de Transmisión Durán 230 kV,Sistema de Transmisión Durán,230 kV,2028,
+12,"Subestación San Gregorio 138 kV, ampliación (Jipijapa) 1 bahía de línea 138 kV","Subestación San Gregorio, ampliación (Jipijapa) bahía de línea",138 kV; 1 bahía; 138 kV,2028,"Voltage appears twice: first for the substation, second for the line bay. The '1' is a count of line bays, written here as '1 bahía'."
+13,Capacitores móviles S/E San Gregorio 2x30 MVAr a nivel de 230 kV,Capacitores móviles S/E San Gregorio,2x30 MVAr; 230 kV,2028,2x30 = 2 units of 30 MVAr. 'a nivel de' (at the level of) removed together with the voltage.
+14,Capacitores móviles S/E Nueva Prosperina 2x60 MVAr 230 kV,Capacitores móviles S/E Nueva Prosperina,2x60 MVAr; 230 kV,2028,"2x60 = 2 units of 60 MVAr. Same equipment size as the 'Nueva Prosperina ampliación 2X60 MVAR' substation row (2026), but a separate mobile-capacitor entry."
+15,Sistema de Transmisión Chongón Posorja 230 kV,Sistema de Transmisión Chongón Posorja,230 kV,2028,"Annex C has a similar 'Lago Chongón- Posorja, 230 kV' entry (2031); relationship not stated in the source."
+16,Sistema de Transmisión El Pimo - San Idelfonso 230 kV,Sistema de Transmisión El Pimo - San Idelfonso,230 kV,2028,'San Idelfonso' spelled as printed (the substation is usually written San Ildefonso).
+17,Sistema de Transmisión Membrillo - Matala - La Avanzada 230 kV,Sistema de Transmisión Membrillo - Matala - La Avanzada,230 kV,2028,Annex C has a related 'Membrillo- Matala-Colectora' line (2031).
+18,Sistema de Transmisión Jaramijó - San Gregorio 138 kV,Sistema de Transmisión Jaramijó - San Gregorio,138 kV,2029,
+19,Sistema de Transmisión Las Brisas 230/69 kV,Sistema de Transmisión Las Brisas,230/69 kV,2029,
+20,Capacitores móviles S/E Chone 20 MVAr a nivel de 69 kV,Capacitores móviles S/E Chone,20 MVAr; 69 kV,2029,'a nivel de' removed together with the voltage.
+21,Capacitores móviles S/E Durán 2x60 MVAr 230 kV,Capacitores móviles S/E Durán,2x60 MVAr; 230 kV,2029,2x60 = 2 units of 60 MVAr.
+22,Capacitores móviles Lago de Chongón 2x30 MVAr 138 kV,Capacitores móviles Lago de Chongón,2x30 MVAr; 138 kV,2029,"2x30 = 2 units of 30 MVAr. Title has no 'S/E' prefix, unlike neighbouring rows."
+23,Capacitores móviles S/E Santa Elena 2x30 MVAr 138 kV,Capacitores móviles S/E Santa Elena,2x30 MVAr; 138 kV,2029,2x30 = 2 units of 30 MVAr.
+24,"Subestación Las Brisas, ampliación a 69 kV, 2x60 MVAR","Subestación Las Brisas, ampliación",69 kV; 2x60 MVAR,2029,'a' removed with the voltage: 'ampliación a 69 kV' = extension to the 69 kV level. 2x60 = 2 units of 60 MVAR.
+25,"Adquisición de cinco (5) bahías móviles de línea: dos (2) a nivel de 230 kV, dos (2) a nivel de 138 kV y uno (1) a nivel de 69 kV. Incluye un cabezal para traslado de bahías móviles",Adquisición de bahías móviles de línea. Incluye un cabezal para traslado de bahías móviles,5 bahías; 2 bahías @ 230 kV; 2 bahías @ 138 kV; 1 bahía @ 69 kV,2029,"Spelled-out numbers converted to digits; the breakdown by voltage was lifted out of the name (5 = 2+2+1). 'un cabezal' (one head/gantry) kept in the name as an article, not counted."
+26,Modernización de subestaciones del SNT: Subestación Portoviejo 138/69 kV 2x167 MVA,Modernización de subestaciones del SNT: Subestación Portoviejo,138/69 kV; 2x167 MVA,2029,"2x167 = 2 units of 167 MVA. Portoviejo also appears below with 2x225 MVA (same half-year); possible overlap, unresolved in the source."
+27,"Línea de Transmisión San Gregorio – Portoviejo, 138 kV, 7 km, repotenciación","Línea de Transmisión San Gregorio – Portoviejo, repotenciación",138 kV; 7 km,2029,
+28,"Subestación Pimampiro 230/138 kV, 225 MVA, ampliación","Subestación Pimampiro, ampliación",230/138 kV; 225 MVA,2029,
+29,"Adquisición de dos S/E móviles: 230/69/4 kV 60 MVA y 138/69/4 kV 60 MVA, incluye cabezal","Adquisición de S/E móviles, incluye cabezal",2 S/E móviles; 230/69/4 kV; 60 MVA; 138/69/4 kV; 60 MVA,2029,'dos' converted to 2. Three-level voltage ratios (with a 4 kV tertiary) kept as one item each; each 60 MVA belongs to the ratio printed before it.
+30,Capacitor móvil S/E Francisco de Orellana 5 MVAr a nivel de 69 kV,Capacitor móvil S/E Francisco de Orellana,5 MVAr; 69 kV,2029,'a nivel de' removed together with the voltage.
+31,Modernización y repotenciación de S/E Portoviejo 138/69 kV 2x225 MVA,Modernización y repotenciación de S/E Portoviejo,138/69 kV; 2x225 MVA,2029,"2x225 = 2 units of 225 MVA. Possible overlap with the 'Subestación Portoviejo 2x167 MVA' row (same half-year, different capacity); unresolved in the source."
+32,Sistema de Transmisión Taday - Cuenca 138 kV,Sistema de Transmisión Taday - Cuenca,138 kV,2029,
+33,Sistema de Transmisión Durán - Las Brisas 230/69 kV,Sistema de Transmisión Durán - Las Brisas,230/69 kV,2029,
+34,Línea de Transmisión Palmar- San Juan Manta 500 kV (doble circuito),Línea de Transmisión Palmar- San Juan Manta (doble circuito),500 kV,2029,"'doble circuito' (double circuit) is descriptive text, not a numeric quantity, so it stays in the name."
+35,"Subestación La Avanzada, ampliación a 138 kV, 3x30 MVAR","Subestación La Avanzada, ampliación",138 kV; 3x30 MVAR,2029,'a' removed with the voltage. 3x30 = 3 units of 30 MVAR.
+36,"Subestación Puerto Inca, ampliación a 138 kV, 2x30 MVAR","Subestación Puerto Inca, ampliación",138 kV; 2x30 MVAR,2029,'a' removed with the voltage. 2x30 = 2 units of 30 MVAR.
+37,"Subestación Chorrillos 500/230 kV, ampliación","Subestación Chorrillos, ampliación",500/230 kV,2029,
+38,Sistema de transmisión Pasaje – La Avanzada 230 kV,Sistema de transmisión Pasaje – La Avanzada,230 kV,2029,Source uses lowercase 'transmisión' here.
+39,"Sistema de Transmisión Ibarra – Pimampiro, 138 kV, 25.88 km",Sistema de Transmisión Ibarra – Pimampiro,138 kV; 25.88 km,2029,Length uses a decimal point (comma decimals elsewhere in the PDF). Same corridor/year as the later 'Ibarra - Pimampiro 138 kV' row without a length; possible duplicate.
+40,"Línea de Transmisión Pomasqui- Ibarra 138 kV, 60 km, repotenciación","Línea de Transmisión Pomasqui- Ibarra, repotenciación",138 kV; 60 km,2029,
+41,"Subestación Palestina 230/138 kV, 3X125+ 125 MVA, ampliación","Subestación Palestina, ampliación",230/138 kV; 3X125+ 125 MVA,2029,"Compound expression kept exactly as printed. Likely 3 units of 125 MVA plus one more 125 MVA (e.g. a spare), but the source does not define it; total not computed. A second 'Palestina 230/138 kV, Ampliación' row appears in 2030."
+42,Adquisición de dos subestaciones móviles 60 MVA 138/69 kV,Adquisición de subestaciones móviles,2 subestaciones; 60 MVA; 138/69 kV,2029,'dos' converted to 2.
+43,"Adquisición de diez (10) bahías móviles de línea, dos (2) a nivel de 230 kV, tres (3) a nivel de 138 kV y cinco (5) a nivel de 69 kV. Incluye un cabezal para traslado de subestaciones móviles",Adquisición de bahías móviles de línea. Incluye un cabezal para traslado de subestaciones móviles,10 bahías; 2 bahías @ 230 kV; 3 bahías @ 138 kV; 5 bahías @ 69 kV,2029,"Spelled-out numbers converted to digits; breakdown by voltage lifted out of the name (10 = 2+3+5). 'un cabezal' kept in the name as an article, not counted."
+44,Sistema de Transmisión Chachimbiro - Urcuqui 138 kV,Sistema de Transmisión Chachimbiro - Urcuqui,138 kV,2029,
+45,Sistema de Transmisión Ibarra - Pimampiro 138 kV,Sistema de Transmisión Ibarra - Pimampiro,138 kV,2029,"Possible duplicate of the earlier 'Ibarra – Pimampiro, 138 kV, 25.88 km' row; unresolved in the source."
+46,"Subestación Nueva Prosperina 230/69 kV, reposición de transformador 225 MVA","Subestación Nueva Prosperina, reposición de transformador",230/69 kV; 225 MVA,2030,
+47,Sistema de transmisión San Gregorio – Palestina 230 kV,Sistema de transmisión San Gregorio – Palestina,230 kV,2030,
+48,Sistema de Transmisión Chorrillos – Lago Chongón 230 kV,Sistema de Transmisión Chorrillos – Lago Chongón,230 kV,2030,
+49,"Subestación Dos Cerritos 230/69 kV, 4x75 MVA, reemplazo (4x55MVA)","Subestación Dos Cerritos, reemplazo",230/69 kV; 4x75 MVA; 4x55MVA,2030,"'Dos' in 'Dos Cerritos' is part of the name, not a number. Two transformer expressions: 4x75 MVA appears to be the new equipment and the parenthetical 4x55MVA the one replaced (inferred from 'reemplazo', not stated)."
+50,"Subestación Samborondón 230 kV, 138 kV y 69 kV",Subestación Samborondón,230 kV; 138 kV; 69 kV,2030,Three voltage levels listed separately (not a ratio).
+51,"Sistema de Transmisión la Paz - Molino 230 kV (S/E LA PAZ 230/138 kV, 300 MVA; L/T LA PAZ - MOLINO 230 kV, 145 Km, doble CKT)","Sistema de Transmisión la Paz - Molino (S/E LA PAZ; L/T LA PAZ - MOLINO, doble CKT)",230 kV; 230/138 kV; 300 MVA; 230 kV; 145 Km,2030,"Compound project: 230 kV is the system level; 230/138 kV and 300 MVA belong to the La Paz substation; 230 kV and 145 Km belong to the line. 'doble CKT' = double circuit, kept in the name. 'Km' capitalized as printed."
+52,"L/T Shushufindi - Seccionamiento Loreto - Orellana 138 kV, aislado 230 kV","L/T Shushufindi - Seccionamiento Loreto - Orellana, aislado",138 kV; 230 kV,2030,"'aislado 230 kV' = insulated for 230 kV; 138 kV is the stated operating level. Possible overlap with the 'Shushufindi – Orellana 138 kV, aislado en 230 kV' row below (the Loreto sectionalization variant)."
+53,Proyecto de Innovación Tecnológica de la Central Molino para Garantizar el abastecimiento de la demanda de electricidad,Proyecto de Innovación Tecnológica de la Central Molino para Garantizar el abastecimiento de la demanda de electricidad,,2030,No numbers in the title. Concerns a generating plant (Central Molino) although it is listed in the grid annex.
+54,Sistema de Transmisión Severino 230/138 kV,Sistema de Transmisión Severino,230/138 kV,2030,
+55,"Sistema de Transmisión Shushufindi – Orellana 138 kV, aislado en 230 kV","Sistema de Transmisión Shushufindi – Orellana, aislado",138 kV; 230 kV,2030,'aislado en 230 kV' = insulated for 230 kV; 138 kV is the stated operating level. Possible overlap with the Loreto-sectionalization row above.
+56,"Subestación Palestina 230/138 kV, Ampliación","Subestación Palestina, Ampliación",230/138 kV,2030,"Capital 'A' in 'Ampliación' as printed. Possibly related to the 2029 'Palestina ... 3X125+ 125 MVA, ampliación' row; not stated in the source."
+57,Sistema de Transmisión Sopladora - Cardenillo - Taday 230 kV,Sistema de Transmisión Sopladora - Cardenillo - Taday,230 kV,2030,
+58,Sistema de Transmisión Abitagua - San Francisco - Topo 230 kV,Sistema de Transmisión Abitagua - San Francisco - Topo,230 kV,2030,
+59,Sistema de Transmisión La Unión - Pasaje 230 kV,Sistema de Transmisión La Unión - Pasaje,230 kV,2030,

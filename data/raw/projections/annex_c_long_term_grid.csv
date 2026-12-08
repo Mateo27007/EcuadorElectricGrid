@@ -1,0 +1,15 @@
+﻿source_row,original_title,name,numbers_in_title,year,notes
+1,"Sistema de Transmisión Lago Chongón- Posorja, 230 kV",Sistema de Transmisión Lago Chongón- Posorja,230 kV,2031,Similar to Annex B 'Chongón Posorja 230 kV' (2028); relationship not stated in the source.
+2,Línea de Transmisión Membrillo- Matala-Colectora 230 kV (primer circuito),Línea de Transmisión Membrillo- Matala-Colectora (primer circuito),230 kV,2031,'primer circuito' (first circuit) is an ordinal and stays in the name.
+3,Línea de Transmisión La Ceiba-Colectora 230 kV (primer circuito),Línea de Transmisión La Ceiba-Colectora (primer circuito),230 kV,2031,'primer circuito' is an ordinal and stays in the name.
+4,Línea de Transmisión Colectora-Pasaje 500 kV (primer circuito),Línea de Transmisión Colectora-Pasaje (primer circuito),500 kV,2031,'primer circuito' is an ordinal and stays in the name.
+5,"Subestación Colectora 500/230 kV, 600 MVA",Subestación Colectora,500/230 kV; 600 MVA,2031,
+6,Ampliación Subestación Pasaje Bahía línea de transmisión 500 kV,Ampliación Subestación Pasaje Bahía línea de transmisión,500 kV,2031,
+7,Sistema de Transmisión Santiago 500kV (2400 MW),Sistema de Transmisión Santiago,500 kV; 2400 MW,2031,"Rating given in MW (not MVA), unlike the other grid rows. 2400 MW equals the sum of the two 1.200 MW Santiago (G8) phases in Annex A, but the source does not state the link."
+8,"Sistema de Transmisión Zhoray - Sinincay 230 kV, segundo circuito","Sistema de Transmisión Zhoray - Sinincay, segundo circuito",230 kV,2031,'segundo circuito' (second circuit) is an ordinal and stays in the name.
+9,"Subestación Molino, 230/138 kV, 2x3X150+ 1X150 MVA",Subestación Molino,230/138 kV; 2x3X150+ 1X150 MVA,2031,"Compound expression kept exactly as printed. Probably banks built from 150 MVA units plus a spare, but the source does not define it; total not computed."
+10,"Línea de Transmisión Cuenca- La Paz- Yanacocha-Loja 138 kV, 140 km, repotenciación","Línea de Transmisión Cuenca- La Paz- Yanacocha-Loja, repotenciación",138 kV; 140 km,2032,
+11,"Línea de Transmisión Santa Rosa – Santo Domingo-Quevedo a 230 kV, 185 km, repotenciación","Línea de Transmisión Santa Rosa – Santo Domingo-Quevedo, repotenciación",230 kV; 185 km,2032,'a' removed together with the voltage ('a 230 kV').
+12,Modernización y repotenciación de la Subestación Molino 230 kV,Modernización y repotenciación de la Subestación Molino,230 kV,2032,"Same substation as the 2031 'Subestación Molino, 230/138 kV' row; relationship not stated in the source."
+13,Sistema de Almacenamiento 100 MW/4 horas Subestación Milagro 230 kV,Sistema de Almacenamiento Subestación Milagro,100 MW/4 horas; 230 kV,2032,"'100 MW/4 horas' is a power/duration pair (implies 400 MWh, not stated), kept as one item; it mixes MW and hours."
+14,Sistema de Transmisión Chorrillos-Taday-Simón Bolívar-Samborondón 500/230 kV,Sistema de Transmisión Chorrillos-Taday-Simón Bolívar-Samborondón,500/230 kV,2032,

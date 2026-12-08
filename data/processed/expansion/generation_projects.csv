@@ -1,0 +1,51 @@
+﻿project_id,year,name,block,block_no,phase,type,operator,capacity_mw,energy_gwh_yr,province_id,province,canton,location_status,original_title,notes
+A-001,2023,Sarapullo,,,,hydro,CELEC EP - Hidrotoapi,49.0,211.9,17,Pichincha,Machachi,multiple_provinces,Sarapullo,Already in the 2022 fleet (generators_2022.csv). Three provinces listed; see generation_project_provinces.csv. Canton-to-province pairing follows the order printed in the source.
+A-002,2023,Minas de Huascachaca,,,,onwind,Elecaustro S.A.,50.0,130.0,11,Loja,Saraguro,defined,Minas de Huascachaca,Already in the 2022 fleet (generators_2022.csv).
+A-003,2023,Huayquichuma,,,,hydro,SIPENERGY S.A.,6.5,42.7,7,El Oro,Zaruma; Atahualpa,defined,Huayquichuma,Cantons Zaruma and Atahualpa printed hyphenated.
+A-004,2024,Firm generation block 1,"('firm', 'Firm generation')",1,,thermal,State,400.0,3000.0,,,,to_be_defined,Bloque 1 de generación firme - 400 MW,Firm generation for security and quality. Printed firm total is 710 MW but the two firm blocks sum to 700 MW.
+A-005,2024,Alluriquín,,,,hydro,CELEC EP - Hidrotoapi,205.4,888.1,23,Santo Domingo de los Tsáchilas,Santo Domingo,multiple_provinces,Alluriquín,Three provinces listed; see generation_project_provinces.csv. Canton-to-province pairing follows the order printed in the source.
+A-006,2025,El Aromo,,,,solar,Solarpack,200.0,340.0,13,Manabí,Manta; Montecristi,defined,El Aromo,
+A-007,2025,Villonaco III,,,,onwind,Cobra Zero-E Villonaco,110.0,360.0,11,Loja,Loja,defined,Villonaco III,
+A-008,2025,Firm generation block 2,"('firm', 'Firm generation')",2,,thermal,State,300.0,2250.0,,,,to_be_defined,Bloque 2 de generación firme - 300 MW,Firm generation for security and quality. Printed firm total is 710 MW but the two firm blocks sum to 700 MW.
+A-009,2026,Machala Gas Unit 3,,,,thermal,CELEC EP - Termogas Machala,77.0,510.0,7,El Oro,El Guabo,defined,Machala Gas Tercera Unidad,
+A-010,2026,Mazar-Dudas - San Antonio,,,,hydro,CELEC EP - Hidroazogues,7.19,44.9,3,Cañar,Azogues,defined,Mazar-Dudas: San Antonio,
+A-011,2026,Chorrillos,,,,hydro,Hidrozamora EP,4.0,23.2,19,Zamora Chinchipe,Zamora,defined,Chorrillos,Different asset from the Chorrillos 500/230 kV substation in the grid annexes.
+A-012,2026,ERNC block 1,"('ERNC', 'ERNC')",1,,solar,PPS awardees,317.6,763.1,,,,multiple_unspecified,Bloque 1 ERNC: Fotovoltaico - 318 MW,Title says 318 MW; the capacity column prints 317.60 (kept).
+A-013,2026,Mazar-Dudas - Dudas,,,,hydro,CELEC EP - Hidroazogues,6.82,37.7,3,Cañar,Azogues,defined,Mazar-Dudas: Dudas,
+A-014,2026,Soldados Yanuncay - Soldados,,,,hydro,Elecaustro S.A.,7.2,33.8,1,Azuay,Cuenca,defined,Soldados Yanuncay: Central Soldados,
+A-015,2026,El Salto,,,,hydro,Hidroequinoccio EP,30.0,247.0,17,Pichincha,Pedro Vicente Maldonado,defined,El Salto,
+A-016,2026,ERNC block 1,"('ERNC', 'ERNC')",1,,onwind,PPS awardees,45.0,181.3,,,,to_be_defined,Bloque 1 ERNC: Eólica - 45 MW,
+A-017,2026,Soldados Yanuncay - Yanuncay,,,,hydro,Elecaustro S.A.,14.6,82.1,1,Azuay,Cuenca,defined,Soldados Yanuncay: Central Yanuncay,
+A-018,2027,Ibarra Fugúa,,,,hydro,Hidro Ibarra Fugúa S.A.,30.0,208.0,4,Carchi,Bolívar,defined,Ibarra Fugúa,
+A-019,2027,Machala Gas Combined Cycle,,,,thermal,CELEC EP - Termogas Machala,110.0,690.0,7,El Oro,El Guabo,defined,Machala Gas Ciclo Combinado,
+A-020,2027,Maravilla,,,,hydro,Hidroequinoccio EP,9.0,61.6,17,Pichincha,Quito,defined,Maravilla,
+A-021,2027,La Magdalena,,,,hydro,Hidroequinoccio EP,20.0,167.0,10,Imbabura,Cotacachi,defined,La Magdalena,
+A-022,2027,ERNC block 1,"('ERNC', 'ERNC')",1,,hydro,PPS awardees,149.0,912.85,,,,multiple_unspecified,Bloque 1 ERNC: Hidroeléctrico - 149 MW,
+A-023,2027,ERNC block 2,"('ERNC', 'ERNC')",2,,solar,PPS awardees,170.0,327.62,,,,multiple_unspecified,Bloque 2 ERNC: Fotovoltaico - 170 MW,
+A-024,2028,Combined cycle block 1,"('combined_cycle', 'Combined cycle')",1,,thermal,PPS awardee,400.0,3000.0,,,,to_be_defined,Bloque de Ciclo Combinado I - 400 MW,Printed 'Bloque de Ciclo Combinado I'.
+A-025,2028,Thermal replacement block 1,"('thermal_replacement', 'Thermal replacement')",1,,thermal,CELEC EP,200.0,1500.0,,,,celec_to_define,Bloque 1 Reposición Parque Termoeléctrico - 200 MW,Counted as replacement in the printed totals (two replacement blocks = 400 MW).
+A-026,2028,ERNC block 3,"('ERNC', 'ERNC')",3,,solar,PPS awardees,130.0,250.54,,,,to_be_defined,Bloque 3 ERNC: Fotovoltaico - 130 MW,
+A-027,2028,ERNC block 2,"('ERNC', 'ERNC')",2,,onwind,PPS awardees,300.0,1314.0,,,,multiple_unspecified,Bloque 2 ERNC: Eólico - 300 MW,
+A-028,2028,Villonaco II,"('ERNC', 'ERNC')",3,,onwind,State,80.0,350.4,11,Loja,Loja,defined,Bloque 3 ERNC: Eólico Villonaco II,
+A-029,2028,ERNC block 2,"('ERNC', 'ERNC')",2,,hydro,PPS awardees,200.0,1224.6,,,,multiple_unspecified,Bloque 2 ERNC: Hidroeléctrico - 200 MW,
+A-030,2028,ERNC block 2,"('ERNC', 'ERNC')",2,,biomass,PPS awardees,30.0,236.5,,,,multiple_unspecified,Bloque 2 ERNC: Biomasa 30 MW,
+A-031,2028,Quijos,,,,hydro,CELEC EP,50.0,355.0,15,Napo,Quijos,defined,Quijos,
+A-032,2029,Chachimbiro,,,,geothermal,CELEC EP,50.0,394.2,10,Imbabura,Urcuquí,defined,Chachimbiro,
+A-033,2029,Thermal replacement block 2,"('thermal_replacement', 'Thermal replacement')",2,,thermal,CELEC EP,200.0,1500.0,,,,celec_to_define,Bloque 2 Reposición Parque Termoeléctrico - 200 MW,Counted as replacement in the printed totals (two replacement blocks = 400 MW).
+A-034,2029,Tugaduaja 1,,,1,solar,EPESA EP,130.0,250.54,24,Santa Elena,Santa Elena,defined,Tugaduaja 1 – Fase 1,
+A-035,2029,Tugaduaja 2,,,1,thermal,EPESA EP,130.0,969.35,24,Santa Elena,Santa Elena,defined,Tugaduaja 2 – Fase 1,
+A-036,2030,ERNC block 3,"('ERNC', 'ERNC')",3,,hydro,State,250.0,1492.7,,,,to_be_defined,Bloque 3 ERNC: Hidroeléctrico - 250 MW,
+A-037,2030,Paute - Cardenillo,,,,hydro,PPS awardee,595.6,3409.0,14,Morona Santiago,Santiago de Méndez,defined,Paute - Cardenillo,
+A-038,2030,El Tambo,,,,solar,EPESA EP,200.0,385.44,24,Santa Elena,Santa Elena,defined,El Tambo,
+A-039,2030,Uchucay,,,,solar,Elecaustro S.A.,25.0,39.42,11,Loja,Saraguro,defined,Fotovoltaico Uchucay,
+A-040,2030,Yuluc,,,,solar,Elecaustro S.A.,25.0,39.42,11,Loja,Saraguro,defined,Fotovoltaico Yuluc,Same site name as the wind project Yuluc (different technology).
+A-041,2030,Yuluc,,,,onwind,Elecaustro S.A.,30.0,59.0,11,Loja,Saraguro,defined,Eólico Yuluc,Same site name as the solar project Yuluc (different technology).
+A-042,2030,Infiernillos,,,,hydro,Elecaustro S.A.,19.64,120.43,11,Loja,Saraguro,defined,Infiernillos,
+A-043,2030,Santa Elena,,,,solar,PPS awardee,200.0,385.44,24,Santa Elena,Santa Elena,defined,Santa Elena Fotovoltaico,Plant name is the same as its province.
+A-044,2030,Palmar,,,1,thermal,EPESA EP,200.0,1489.2,24,Santa Elena,Santa Elena,defined,Palmar – Fase 1,"Printed energy (1489.20 GWh) is identical to Palmar phase 2, which has a different capacity; kept as printed."
+A-045,2031,Santiago (G8),,,1,hydro,PPS awardee,1200.0,9874.0,14,Morona Santiago,Tiwintza; Limón Indanza,defined,"Santiago (G8), Fase I",
+A-046,2031,Tugaduaja 1,,,2,solar,EPESA EP,150.0,289.0,24,Santa Elena,Santa Elena,defined,Tugaduaja 1 – Fase 2,
+A-047,2031,Huapamala,,,,hydro,Elecaustro S.A.,5.2,31.76,11,Loja,Saraguro,defined,Huapamala,
+A-048,2032,Santiago (G8),,,2,hydro,PPS awardee,1200.0,4739.0,14,Morona Santiago,Tiwintza; Limón Indanza,defined,"Santiago (G8), Fase II",
+A-049,2032,Tugaduaja 2,,,2,thermal,EPESA EP,150.0,2058.0,24,Santa Elena,Santa Elena,defined,Tugaduaja 2 – Fase 2,Printed energy (2058.00 GWh) exceeds 150 MW x 8760 h = 1314 GWh (implied capacity factor 1.57); kept as printed.
+A-050,2032,Palmar,,,2,thermal,EPESA EP,350.0,1489.2,24,Santa Elena,Santa Elena,defined,Palmar – Fase 2,"Printed energy (1489.20 GWh) is identical to Palmar phase 1, which has a different capacity; kept as printed."
